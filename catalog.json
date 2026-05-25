@@ -1,0 +1,28 @@
+{
+  "catalog_version": "1.0",
+  "updated": "2026-05-25T00:00:00Z",
+  "registry": "docker.io/openhackathons",
+  "content": [
+    {
+      "id": "agentic-ai-bootcamp",
+      "type": "tutorial",
+      "name": "Agentic AI Bootcamp",
+      "description": "Tutorial environment for the OpenHackathons Agentic AI Bootcamp.",
+      "tags": ["agentic-ai", "llm", "tutorial", "bootcamp"],
+      "image": "agentic-ai-bootcamp",
+      "latest": "202605",
+      "versions": {
+        "202605": {
+          "released": "2026-05-13",
+          "notes": "Initial Docker Hub tutorial image.",
+          "digest": "sha256:f6b8b404bb3141e40f124a7d4f065f6575da568bfa9ae0b5b211911d8b6e6208"
+        }
+      },
+      "requirements": {
+        "gpu": 1,
+        "cpu": 4,
+        "memory": "16Gi"
+      }
+    }
+  ]
+}
